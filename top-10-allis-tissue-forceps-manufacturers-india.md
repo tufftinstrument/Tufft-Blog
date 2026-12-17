@@ -128,13 +128,3 @@ Compare the product specification, material information, workmanship, documentat
 Visit the [TUFFT forceps collection](https://www.tufft.in/collections/forceps) or the [official TUFFT website](https://www.tufft.in/) and contact the company to confirm current products, specifications and availability.
 
 ---
-
-## Sources and verification note
-
-The supplier names and locations in this article were cross-checked against publicly available trade-directory listings for Allis tissue forceps. Directory listings can be incomplete or change over time; they do not independently verify manufacturing status, product quality, certifications or current stock.
-
-- [TradeIndia – Allis Tissue Forcep manufacturers and suppliers](https://www.tradeindia.com/manufacturers/allis-tissue-forcep.html)
-- [IndiaMART – Allis Tissue Holding Forceps listings](https://dir.indiamart.com/impcat/allis-tissue-forcep.html)
-- [IndiaMART – Allis Tissue Forcep suppliers in Ahmedabad](https://dir.indiamart.com/ahmedabad/allis-tissue-forcep.html)
-
-**Publisher's note:** This is a supplier-research guide, not an independently audited “best of” ranking. Confirm every company's current details and product availability before publication. Do not describe a company as a manufacturer unless that status has been verified directly.
